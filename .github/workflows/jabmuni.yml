@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths: ['jabmuni/queue.json', 'jabmuni/enabled.txt', '.github/workflows/jabmuni.yml']
   schedule:
-    - cron: "2,12,22,32,42,52 * * * *"
+    # 게시 시각(KST 07:20 / 13:20 / 19:20 / 23:20) 직후 3번만 확인: +5분, +20분, +40분  (cron은 UTC = KST-9)
+    - cron: "25,40 4,10,14,22 * * *"
+    - cron: "0 5,11,15,23 * * *"
 concurrency:
   group: jabmuni
   cancel-in-progress: false
@@ -14,7 +16,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: 스레드(+인스타) 게시
@@ -25,7 +27,7 @@ jobs:
         run: |
           git config user.name "jabmuni-bot"
           git config user.email "jabmuni-bot@users.noreply.github.com"
-          python3 jabmuni/post.py --loop
+          python3 jabmuni/post.py --run   # 한 번 확인하고 바로 종료 (켜 두고 대기 X)
       - name: 기록 저장
         if: always()
         run: |
