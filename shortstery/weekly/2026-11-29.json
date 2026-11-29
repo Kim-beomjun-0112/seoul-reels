@@ -1,0 +1,290 @@
+{
+ "date": "2026-11-29",
+ "period_note": "채널 첫 주(첫 공개 11-22). 7일=20,993회, 28일=21,910회",
+ "channel": {
+  "views_7d": 20993,
+  "views_28d": 21910,
+  "avg_view_duration": "1:45",
+  "avg_view_pct": 106.6,
+  "subs_net_28d": 38,
+  "likes_28d": 343,
+  "engaged_views_28d": 10000,
+  "like_rate_pct": 1.57,
+  "subs_per_1k_views": 1.73,
+  "total_subscribers": 38,
+  "median_views_per_video": 828.5,
+  "monthly_viewers": 6700
+ },
+ "retention": {
+  "stayed_pct": 61.6,
+  "swiped_pct": 38.4
+ },
+ "traffic_sources_shorts": {
+  "shorts_feed": 97.1,
+  "youtube_search": 1.4,
+  "other_youtube_features": 1.0,
+  "channel_page": 0.3,
+  "external": 0.0,
+  "non_feed_total": 2.9
+ },
+ "returning_viewers_pct": 0.4,
+ "audience": {
+  "new": 99.6,
+  "casual": 0.4,
+  "regular": 0.0
+ },
+ "viral": [
+  "아멜리아 에어하트"
+ ],
+ "underperforming": [
+  "투탕카멘의 저주",
+  "MH370",
+  "잭 더 리퍼",
+  "아나스타샤",
+  "로스웰 UFO",
+  "D.B. 쿠퍼"
+ ],
+ "vote_comment_replies": 0,
+ "videos": [
+  {
+   "topic": "아멜리아 에어하트",
+   "published": "2026-11-28",
+   "views": 1887,
+   "avg_view_duration": "2:26",
+   "avg_view_pct": 93.0,
+   "subs": 8,
+   "likes": 48
+  },
+  {
+   "topic": "나스카 라인",
+   "published": "2026-11-26",
+   "views": 1491,
+   "avg_view_duration": "1:23",
+   "avg_view_pct": 87.4,
+   "subs": 5,
+   "likes": 26
+  },
+  {
+   "topic": "스톤헨지",
+   "published": "2026-11-25",
+   "views": 1392,
+   "avg_view_duration": "1:20",
+   "avg_view_pct": 92.5,
+   "subs": 1,
+   "likes": 16
+  },
+  {
+   "topic": "버뮤다 삼각지대의 시작",
+   "published": "2026-11-23",
+   "views": 1377,
+   "avg_view_duration": "1:54",
+   "avg_view_pct": 123.4,
+   "subs": 5,
+   "likes": 39
+  },
+  {
+   "topic": "댜틀로프 고개 사건",
+   "published": "2026-11-22",
+   "views": 1305,
+   "avg_view_duration": "1:58",
+   "avg_view_pct": 135.9,
+   "subs": 3,
+   "likes": 18
+  },
+  {
+   "topic": "와우! 신호",
+   "published": "2026-11-25",
+   "views": 1229,
+   "avg_view_duration": "1:51",
+   "avg_view_pct": 114.1,
+   "subs": 1,
+   "likes": 13
+  },
+  {
+   "topic": "네스호 괴물",
+   "published": "2026-11-23",
+   "views": 1213,
+   "avg_view_duration": "1:20",
+   "avg_view_pct": 86.3,
+   "subs": 2,
+   "likes": 27
+  },
+  {
+   "topic": "퉁구스카 대폭발",
+   "published": "2026-11-27",
+   "views": 1175,
+   "avg_view_duration": "3:11",
+   "avg_view_pct": 191.7,
+   "subs": 0,
+   "likes": 21
+  },
+  {
+   "topic": "아틀란티스",
+   "published": "2026-11-29",
+   "views": 1167,
+   "avg_view_duration": "1:55",
+   "avg_view_pct": 111.9,
+   "subs": 0,
+   "likes": 8
+  },
+  {
+   "topic": "안티키테라 기계",
+   "published": "2026-11-28",
+   "views": 1089,
+   "avg_view_duration": "2:05",
+   "avg_view_pct": 131.0,
+   "subs": 0,
+   "likes": 15
+  },
+  {
+   "topic": "모나리자 도난 사건",
+   "published": "2026-11-29",
+   "views": 1047,
+   "avg_view_duration": "1:02",
+   "avg_view_pct": 64.6,
+   "subs": 0,
+   "likes": 7
+  },
+  {
+   "topic": "오크섬 머니 핏",
+   "published": "2026-11-27",
+   "views": 926,
+   "avg_view_duration": "1:34",
+   "avg_view_pct": 92.4,
+   "subs": 0,
+   "likes": 15
+  },
+  {
+   "topic": "메리 셀레스트호",
+   "published": "2026-11-26",
+   "views": 907,
+   "avg_view_duration": "1:12",
+   "avg_view_pct": 94.2,
+   "subs": 3,
+   "likes": 5
+  },
+  {
+   "topic": "이스터섬 모아이",
+   "published": "2026-11-24",
+   "views": 750,
+   "avg_view_duration": "1:41",
+   "avg_view_pct": 116.2,
+   "subs": 0,
+   "likes": 9
+  },
+  {
+   "topic": "조디악 킬러",
+   "published": "2026-11-27",
+   "views": 627,
+   "avg_view_duration": "1:30",
+   "avg_view_pct": 98.5,
+   "subs": 1,
+   "likes": 7
+  },
+  {
+   "topic": "데스밸리 움직이는 돌",
+   "published": "2026-11-27",
+   "views": 609,
+   "avg_view_duration": "1:39",
+   "avg_view_pct": 113.5,
+   "subs": 2,
+   "likes": 19
+  },
+  {
+   "topic": "크롭서클",
+   "published": "2026-11-28",
+   "views": 582,
+   "avg_view_duration": "1:09",
+   "avg_view_pct": 79.4,
+   "subs": 0,
+   "likes": 11
+  },
+  {
+   "topic": "보이니치 필사본",
+   "published": "2026-11-25",
+   "views": 525,
+   "avg_view_duration": "1:34",
+   "avg_view_pct": 118.2,
+   "subs": 0,
+   "likes": 6
+  },
+  {
+   "topic": "빅풋",
+   "published": "2026-11-25",
+   "views": 491,
+   "avg_view_duration": "1:12",
+   "avg_view_pct": 85.7,
+   "subs": 3,
+   "likes": 12
+  },
+  {
+   "topic": "하멜른 피리 부는 사나이",
+   "published": "2026-11-28",
+   "views": 465,
+   "avg_view_duration": "1:25",
+   "avg_view_pct": 94.2,
+   "subs": 2,
+   "likes": 6
+  },
+  {
+   "topic": "투탕카멘의 저주",
+   "published": "2026-11-24",
+   "views": 344,
+   "avg_view_duration": "2:35",
+   "avg_view_pct": 168.6,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "MH370",
+   "published": "2026-11-23",
+   "views": 102,
+   "avg_view_duration": "2:19",
+   "avg_view_pct": 174.1,
+   "subs": 2,
+   "likes": 3
+  },
+  {
+   "topic": "잭 더 리퍼",
+   "published": "2026-11-24",
+   "views": 97,
+   "avg_view_duration": "0:48",
+   "avg_view_pct": 61.2,
+   "subs": 1,
+   "likes": 4
+  },
+  {
+   "topic": "아나스타샤",
+   "published": "2026-11-26",
+   "views": 93,
+   "avg_view_duration": "1:03",
+   "avg_view_pct": 62.2,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "로스웰 UFO",
+   "published": "2026-11-24",
+   "views": 70,
+   "avg_view_duration": "0:54",
+   "avg_view_pct": 57.0,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "D.B. 쿠퍼",
+   "published": "2026-11-23",
+   "views": 33,
+   "avg_view_duration": "1:37",
+   "avg_view_pct": 106.7,
+   "subs": 0,
+   "likes": 3
+  },
+  {
+   "topic": "대피라미드",
+   "published": "2026-11-29",
+   "views": 6,
+   "note": "오늘 공개, 집계 전"
+  }
+ ]
+}
