@@ -154,6 +154,7 @@ def run(preview=False):
             print(f"{it['ep']}: 유튜브 아직 비공개 → 대기")
             continue
         s = state.setdefault(it["ep"], {})
+        ok = True
         if need_ig and IG_TOKEN:
             try:
                 s["ig"] = post_ig(it)
@@ -161,6 +162,7 @@ def run(preview=False):
                 print(f"{it['ep']}: 인스타 게시 {s['ig']}")
             except Exception as e:
                 print(f"{it['ep']}: 인스타 실패 {e}")
+                ok = False
             jsave("state.json", state)
         if need_th and TH_TOKEN:
             try:
@@ -169,8 +171,10 @@ def run(preview=False):
                 print(f"{it['ep']}: 스레드 게시 {s['th']}")
             except Exception as e:
                 print(f"{it['ep']}: 스레드 실패 {e}")
+                ok = False
             jsave("state.json", state)
-        break  # 한 번에 한 편만
+        if ok:
+            break  # 한 번에 한 편만 (실패한 편은 다음 실행에 다시 시도하고, 뒤 편이 막히지 않게 넘어감)
     else:
         print("올릴 차례인 항목 없음")
 
