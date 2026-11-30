@@ -72,11 +72,12 @@ def yt_public(vid):
 def wait_ready(base, cid, token, field, ok, bad, limit=600):
     t0 = time.time()
     while time.time() - t0 < limit:
-        st = call(base, "GET", cid, token, fields=field).get(field, "")
+        info = call(base, "GET", cid, token, fields=field + (",status" if field == "status_code" else ""))
+        st = info.get(field, "")
         if st in ok:
             return
         if st in bad:
-            raise RuntimeError(f"컨테이너 처리 실패: {st}")
+            raise RuntimeError(f"컨테이너 처리 실패: {st} {info.get('status', '')}")
         time.sleep(10)
     raise RuntimeError("컨테이너 처리 시간 초과")
 
