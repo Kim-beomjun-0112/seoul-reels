@@ -69,7 +69,7 @@ def yt_public(vid):
         return False
 
 
-def wait_ready(base, cid, token, field, ok, bad, limit=600):
+def wait_ready(base, cid, token, field, ok, bad, limit=240):
     t0 = time.time()
     while time.time() - t0 < limit:
         info = call(base, "GET", cid, token, fields=field + (",status" if field == "status_code" else ""))
@@ -126,7 +126,7 @@ def post_th(item):
 def due_items(queue, state, now):
     for it in sorted(queue, key=lambda x: x["publish_at"]):
         s = state.get(it["ep"], {})
-        need_ig = it.get("ig") is True and not s.get("ig")
+        need_ig = it.get("ig") is True and not s.get("ig") and s.get("ig_fail", 0) < 3
         need_th = it.get("threads") is True and not s.get("th")
         if (need_ig or need_th) and dt.datetime.fromisoformat(it["publish_at"]) <= now:
             yield it, need_ig, need_th
@@ -163,6 +163,7 @@ def run(preview=False):
                 print(f"{it['ep']}: 인스타 게시 {s['ig']}")
             except Exception as e:
                 print(f"{it['ep']}: 인스타 실패 {e}")
+                s["ig_fail"] = s.get("ig_fail", 0) + 1
                 ok = False
             jsave("state.json", state)
         if need_th and TH_TOKEN:
