@@ -1,0 +1,36 @@
+name: membership
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['membership/queue.json', 'membership/enabled.txt', '.github/workflows/membership.yml']
+  schedule:
+    # 멤버Ship선장: 유튜브 공개 1시간 뒤(KST 08:00 / 12:30 / 17:00 / 21:30 / 23:00·23:30) 직후에 확인  (cron은 UTC = KST-9)
+    - cron: "5,20,40 23,8 * * *"
+    - cron: "35,50 3,12 * * *"
+    - cron: "10 4,13 * * *"
+    - cron: "5,35,50 14 * * *"
+concurrency:
+  group: membership
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: 인스타 릴스 + 스레드 게시
+        env:
+          MEMBER_IG_TOKEN: ${{ secrets.MEMBER_IG_TOKEN }}
+          MEMBER_TH_TOKEN: ${{ secrets.MEMBER_TH_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: python3 membership/post.py --run
+      - name: 기록 저장
+        if: always()
+        run: |
+          git config user.name "membership-bot"
+          git config user.email "membership-bot@users.noreply.github.com"
+          git add membership/state.json
+          git diff --cached --quiet || { git commit -m "멤버Ship선장 게시 기록"; git pull --rebase -q; git push; }
