@@ -1,0 +1,32 @@
+name: eco-ig
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['eco/queue.json', 'eco/enabled.txt', '.github/workflows/eco.yml']
+  schedule:
+    # 게시 시각(KST 12:30 / 18:30 / 21:30) 직후 확인: +5분, +25분  (cron은 UTC = KST-9)
+    - cron: "35,55 3,9,12 * * *"
+concurrency:
+  group: eco-ig
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 인스타 예고편 릴스 게시
+        env:
+          SEOUL_IG_TOKEN: ${{ secrets.SEOUL_IG_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: python3 eco/post.py --run
+      - name: 기록 저장
+        if: always()
+        run: |
+          git config user.name "eco-bot"
+          git config user.email "eco-bot@users.noreply.github.com"
+          git add eco/state.json
+          git diff --cached --quiet || { git commit -m "경용사 인스타 게시 기록"; git pull --rebase -q; git push; }
