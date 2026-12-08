@@ -178,7 +178,7 @@ def run(preview=False):
                 print(name, "토큰 오류:", e)
     ids = None
     for it, need_ig, need_th in due_items(queue, state, now):
-        if not it.get("yt_id"):
+        if not it.get("yt_id") and it.get("kind") != "intro":
             ids = rss_ids() if ids is None else ids
             it["yt_id"] = ids.get(norm(it["title"]), "")
             if not it["yt_id"]:
