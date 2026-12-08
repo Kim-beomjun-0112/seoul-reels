@@ -5,8 +5,10 @@ on:
     branches: [main]
     paths: ['eco/queue.json', 'eco/enabled.txt', '.github/workflows/eco.yml']
   schedule:
-    # 게시 시각(KST 12:30 / 18:30 / 21:30) 직후 확인: +5분, +25분  (cron은 UTC = KST-9)
-    - cron: "35,55 3,9,12 * * *"
+    # 게시 시각(KST 12:30 / 18:30 / 21:30) 뒤 여러 번 확인 (예약 실행이 빠지는 경우 대비, cron은 UTC = KST-9)
+    - cron: "41 3,9,12 * * *"
+    - cron: "13 4,10,13 * * *"
+    - cron: "47 4,10,13 * * *"
 concurrency:
   group: eco-ig
   cancel-in-progress: false
