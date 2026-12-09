@@ -1,6 +1,10 @@
 name: eco-ig
 on:
   workflow_dispatch:
+  # GitHub 예약 실행이 이 워크플로에서 자주 빠져서, 다른 자동화가 끝날 때마다 같이 확인
+  workflow_run:
+    workflows: [science, membership, shortstery, threads]
+    types: [completed]
   push:
     branches: [main]
     paths: ['eco/queue.json', 'eco/enabled.txt', '.github/workflows/eco.yml']
