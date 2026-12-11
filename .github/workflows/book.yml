@@ -1,0 +1,33 @@
+name: book
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['book/queue.json', 'book/enabled.txt', '.github/workflows/book.yml']
+  schedule:
+    # 유튜브 공개(KST 21:00) 직후 3번만 확인: 21:05 / 21:20 / 21:40  (cron은 UTC = KST-9)
+    - cron: "5,20,40 12 * * *"
+concurrency:
+  group: book
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 인스타 릴스 + 스레드 게시
+        env:
+          JABMUNI_IG_TOKEN: ${{ secrets.JABMUNI_IG_TOKEN }}
+          JABMUNI_TH_TOKEN: ${{ secrets.JABMUNI_TH_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: python3 book/post.py --run
+      - name: 기록 저장
+        if: always()
+        run: |
+          git config user.name "book-bot"
+          git config user.email "book-bot@users.noreply.github.com"
+          git add book/state.json
+          git diff --cached --quiet || { git commit -m "책을책하다 게시 기록"; git pull --rebase -q; git push; }
