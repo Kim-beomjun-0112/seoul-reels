@@ -3,7 +3,7 @@
 
 queue.json 의 항목을 publish_at(KST) 이 지나고, 유튜브 영상이 공개된 뒤에 올린다.
   - 스레드: 정답은 숨긴 호기심 후킹 글, 첫 댓글 = 유튜브 쇼츠 링크
-  - 인스타: 예고편 릴스 (항목의 "ig": true 일 때만, 지금은 전부 false)
+  - 인스타: 유튜브 공개 2시간 뒤 풀 릴스, 스레드: 4시간 뒤
 한 번 실행에 한 항목만 처리한다. 게시 기록은 state.json.
 
 켜짐/꺼짐: book/enabled.txt 첫 줄이 "on" 일 때만 게시.
@@ -131,12 +131,18 @@ def post_th(item):
 
 
 # ------------------------------------------------------------------ 실행
+IG_DELAY_H = 2   # 유튜브 공개 후 2시간 뒤 인스타
+TH_DELAY_H = 4   # 유튜브 공개 후 4시간 뒤 스레드(인스타 2시간 뒤)
+
+
 def due_items(queue, state, now):
     for it in sorted(queue, key=lambda x: x["publish_at"]):
         s = state.get(it["ep"], {})
-        need_ig = it.get("ig") is True and not s.get("ig")
-        need_th = it.get("threads") is True and not s.get("th")
-        if (need_ig or need_th) and dt.datetime.fromisoformat(it["publish_at"]) <= now:
+        t0 = dt.datetime.fromisoformat(it["publish_at"])
+        intro = it.get("kind") == "intro"
+        need_ig = it.get("ig") is True and not s.get("ig") and now >= t0 + dt.timedelta(hours=0 if intro else IG_DELAY_H)
+        need_th = it.get("threads") is True and not s.get("th") and now >= t0 + dt.timedelta(hours=0 if intro else TH_DELAY_H)
+        if need_ig or need_th:
             yield it, need_ig, need_th
 
 
