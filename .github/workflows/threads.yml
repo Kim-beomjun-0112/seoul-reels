@@ -14,6 +14,11 @@ permissions:
   pages: write
   id-token: write
 jobs:
+  book:   # 책을책하다 인스타·스레드 게시 확인(올릴 때가 아니면 바로 끝남)
+    uses: ./.github/workflows/book.yml
+    secrets: inherit
+    permissions:
+      contents: write
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 15

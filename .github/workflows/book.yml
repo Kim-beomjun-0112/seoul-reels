@@ -1,13 +1,13 @@
 name: book
 on:
   workflow_dispatch:
+  workflow_call:   # 다른 워크플로의 예약 실행에 얹어서도 돌린다(깃허브 예약 실행이 불규칙해서)
   push:
     branches: [main]
     paths: ['book/queue.json', 'book/enabled.txt', '.github/workflows/book.yml']
   schedule:
     # 유튜브 21:00 공개 → 인스타 23:00, 스레드 01:00 (KST). UTC 14~17시 사이 30분마다 확인
     - cron: "5,35 14-17 * * *"
-    - cron: "36 22 * * *"   # 테스트
 concurrency:
   group: book
   cancel-in-progress: false
