@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths: ['book/queue.json', 'book/enabled.txt', '.github/workflows/book.yml']
   schedule:
-    # 유튜브 21:00 공개 → 인스타 23:00, 스레드 01:00 (KST). UTC 14~17시 사이 30분마다 확인
+    # 유튜브 공개 1시간 뒤 인스타, 2시간 뒤 스레드. 다른 채널 예약 실행에도 얹혀 돈다
     - cron: "5,35 14-17 * * *"
 concurrency:
   group: book
