@@ -133,6 +133,7 @@ def post_th(item):
 # ------------------------------------------------------------------ 실행
 IG_DELAY_H = 1   # 유튜브 공개 1시간 뒤 인스타
 TH_DELAY_H = 2   # 유튜브 공개 2시간 뒤 스레드(인스타 1시간 뒤)
+TH_ENABLED = False  # 스레드 자동 게시 끔(2026-12-17). 다시 켜려면 True
 
 
 def due_items(queue, state, now):
@@ -141,7 +142,7 @@ def due_items(queue, state, now):
         t0 = dt.datetime.fromisoformat(it["publish_at"])
         intro = it.get("kind") == "intro"
         need_ig = it.get("ig") is True and not s.get("ig") and now >= t0 + dt.timedelta(hours=0 if intro else IG_DELAY_H)
-        need_th = it.get("threads") is True and not s.get("th") and now >= t0 + dt.timedelta(hours=0 if intro else TH_DELAY_H)
+        need_th = TH_ENABLED and it.get("threads") is True and not s.get("th") and now >= t0 + dt.timedelta(hours=0 if intro else TH_DELAY_H)
         if need_ig or need_th:
             yield it, need_ig, need_th
 
