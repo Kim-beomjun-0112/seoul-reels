@@ -1,0 +1,606 @@
+{
+ "date": "2026-12-20",
+ "period_note": "직전 기록은 2026-11-29(12-06·12-13 점검 누락). 7일=12-13~12-19, 28일=11-22~12-19. 쇼츠 99개 중 공개 85·예약 14.",
+ "channel": {
+  "views_7d": 2592,
+  "avg_view_duration_7d": "1:36",
+  "avg_view_pct_7d": 121.0,
+  "subs_net_7d": 5,
+  "likes_7d": 29,
+  "engaged_views_7d": 1200,
+  "like_rate_pct_7d": 1.12,
+  "subs_per_1k_views_7d": 1.93,
+  "views_28d": 29667,
+  "avg_view_duration_28d": "1:43",
+  "avg_view_pct_28d": 106.2,
+  "subs_net_28d": 48,
+  "likes_28d": 406,
+  "engaged_views_28d": 13000,
+  "like_rate_pct_28d": 1.37,
+  "subs_per_1k_views_28d": 1.62,
+  "total_subscribers": 48,
+  "median_views_per_video": 79,
+  "monthly_viewers": 11000,
+  "views_90d_approx": 29667
+ },
+ "retention": {
+  "period": "28d",
+  "stayed_pct": 56.9,
+  "swiped_pct": 43.1
+ },
+ "traffic_sources_shorts": {
+  "period": "28d",
+  "shorts_feed": 96.5,
+  "youtube_search": 1.8,
+  "other_youtube_features": 0.9,
+  "channel_page": 0.3,
+  "external": 0.3,
+  "non_feed_total": 3.5
+ },
+ "returning_viewers_pct": 0.7,
+ "audience": {
+  "new": 99.3,
+  "casual": 0.7,
+  "regular": 0.0
+ },
+ "viral": [
+  "스핑크스",
+  "파이스토스 원반"
+ ],
+ "underperforming": [
+  "나치 금열차",
+  "1997년 피닉스 라이트",
+  "한 승객만 꿈을 믿고 내렸다",
+  "마지막 무전"
+ ],
+ "vote_comment_replies": 0,
+ "note": "48시간 조회수는 직접 집계 불가 — 이번 주 업로드의 누적 조회수로 판단",
+ "videos_7d": [
+  {
+   "topic": "스핑크스",
+   "published": "2026-12-15",
+   "views": 1078,
+   "avg_view_duration": "1:44",
+   "avg_view_pct": 121.6,
+   "subs": 0,
+   "likes": 13
+  },
+  {
+   "topic": "파이스토스 원반",
+   "published": "2026-12-17",
+   "views": 913,
+   "avg_view_duration": "1:31",
+   "avg_view_pct": 129.4,
+   "subs": 1,
+   "likes": 8
+  },
+  {
+   "topic": "스프링힐 잭",
+   "published": "2026-12-14",
+   "views": 139,
+   "avg_view_duration": "2:25",
+   "avg_view_pct": 175.3,
+   "subs": 0,
+   "likes": 3
+  },
+  {
+   "topic": "데린쿠유",
+   "published": "2026-12-16",
+   "views": 70,
+   "avg_view_duration": "1:01",
+   "avg_view_pct": 86.2,
+   "subs": 1,
+   "likes": 1
+  },
+  {
+   "topic": "현미경으로 보니 흔적이 남아(토리노 계열 추정)",
+   "published": "2026-12-19",
+   "views": 53,
+   "avg_view_duration": "1:06",
+   "avg_view_pct": 103.9,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "1997년 피닉스 라이트",
+   "published": "2026-12-12",
+   "views": 46,
+   "avg_view_duration": "0:11",
+   "avg_view_pct": 15.1,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "제보당의 괴수",
+   "published": "2026-12-17",
+   "views": 45,
+   "avg_view_duration": "1:11",
+   "avg_view_pct": 127.7,
+   "subs": 1,
+   "likes": 2
+  },
+  {
+   "topic": "1910년 뉴욕에서 사라진 도로시 아놀드",
+   "published": "2026-12-19",
+   "views": 30,
+   "avg_view_duration": "0:49",
+   "avg_view_pct": 84.1,
+   "subs": null,
+   "likes": null
+  },
+  {
+   "topic": "13억 원에 팔렸다",
+   "published": "2026-12-13",
+   "views": 28,
+   "avg_view_duration": "1:06",
+   "avg_view_pct": 68.6,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "뉘른베르크 하늘 전투",
+   "published": "2026-12-18",
+   "views": 24,
+   "avg_view_duration": "0:59",
+   "avg_view_pct": 80.9,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "루프쿤드 해골 호수",
+   "published": "2026-12-12",
+   "views": 21,
+   "avg_view_duration": "0:20",
+   "avg_view_pct": 23.8,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "야마시타 황금",
+   "published": "2026-12-18",
+   "views": 20,
+   "avg_view_duration": "1:12",
+   "avg_view_pct": 103.4,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "리키 맥코믹 쪽지",
+   "published": "2026-12-20",
+   "views": 18,
+   "avg_view_duration": "0:47",
+   "avg_view_pct": 78.3,
+   "subs": null,
+   "likes": null
+  },
+  {
+   "topic": "마지막 무전",
+   "published": "2026-12-15",
+   "views": 15,
+   "avg_view_duration": "1:06",
+   "avg_view_pct": 78.7,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "한 승객만 꿈을 믿고 내렸다",
+   "published": "2026-12-16",
+   "views": 12,
+   "avg_view_duration": "0:51",
+   "avg_view_pct": 74.0,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "나치 금열차",
+   "published": "2026-12-14",
+   "views": 4,
+   "avg_view_duration": "0:55",
+   "avg_view_pct": 61.9,
+   "subs": 0,
+   "likes": 0
+  }
+ ],
+ "videos_28d_top50": [
+  {
+   "topic": "아멜리아 에어하트",
+   "views": 2001,
+   "avg_view_duration": "2:25",
+   "avg_view_pct": 92.2,
+   "subs": 8,
+   "likes": 51
+  },
+  {
+   "topic": "나스카 라인",
+   "views": 1502,
+   "avg_view_duration": "1:23",
+   "avg_view_pct": 87.4,
+   "subs": 5,
+   "likes": 26
+  },
+  {
+   "topic": "마야 문명",
+   "views": 1445,
+   "avg_view_duration": "0:33",
+   "avg_view_pct": 37.4,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "스톤헨지",
+   "views": 1397,
+   "avg_view_duration": "1:20",
+   "avg_view_pct": 92.5,
+   "subs": 1,
+   "likes": 16
+  },
+  {
+   "topic": "버뮤다 삼각지대의 시작",
+   "views": 1377,
+   "avg_view_duration": "1:54",
+   "avg_view_pct": 123.4,
+   "subs": 5,
+   "likes": 39
+  },
+  {
+   "topic": "댜틀로프 고개 사건",
+   "views": 1305,
+   "avg_view_duration": "1:58",
+   "avg_view_pct": 135.9,
+   "subs": 3,
+   "likes": 18
+  },
+  {
+   "topic": "와우! 신호",
+   "views": 1226,
+   "avg_view_duration": "1:51",
+   "avg_view_pct": 114.2,
+   "subs": 1,
+   "likes": 13
+  },
+  {
+   "topic": "네스호 괴물",
+   "views": 1220,
+   "avg_view_duration": "1:20",
+   "avg_view_pct": 86.2,
+   "subs": 2,
+   "likes": 27
+  },
+  {
+   "topic": "아틀란티스",
+   "views": 1182,
+   "avg_view_duration": "1:54",
+   "avg_view_pct": 111.2,
+   "subs": 0,
+   "likes": 8
+  },
+  {
+   "topic": "퉁구스카 대폭발",
+   "views": 1181,
+   "avg_view_duration": "3:11",
+   "avg_view_pct": 191.5,
+   "subs": 0,
+   "likes": 21
+  },
+  {
+   "topic": "안티키테라 기계",
+   "views": 1097,
+   "avg_view_duration": "2:05",
+   "avg_view_pct": 130.9,
+   "subs": 0,
+   "likes": 16
+  },
+  {
+   "topic": "피리 레이스 지도",
+   "views": 1078,
+   "avg_view_duration": "0:52",
+   "avg_view_pct": 63.3,
+   "subs": 1,
+   "likes": 4
+  },
+  {
+   "topic": "스핑크스",
+   "views": 1078,
+   "avg_view_duration": "1:44",
+   "avg_view_pct": 121.6,
+   "subs": 0,
+   "likes": 13
+  },
+  {
+   "topic": "모나리자 도난 사건",
+   "views": 1039,
+   "avg_view_duration": "1:02",
+   "avg_view_pct": 64.3,
+   "subs": 0,
+   "likes": 7
+  },
+  {
+   "topic": "오크섬 머니 핏",
+   "views": 937,
+   "avg_view_duration": "1:33",
+   "avg_view_pct": 92.1,
+   "subs": 0,
+   "likes": 15
+  },
+  {
+   "topic": "파이스토스 원반",
+   "views": 913,
+   "avg_view_duration": "1:31",
+   "avg_view_pct": 129.4,
+   "subs": 1,
+   "likes": 8
+  },
+  {
+   "topic": "메리 셀레스트호",
+   "views": 909,
+   "avg_view_duration": "1:12",
+   "avg_view_pct": 94.5,
+   "subs": 3,
+   "likes": 5
+  },
+  {
+   "topic": "이스터섬 모아이",
+   "views": 768,
+   "avg_view_duration": "1:39",
+   "avg_view_pct": 114.4,
+   "subs": 0,
+   "likes": 9
+  },
+  {
+   "topic": "크롭서클",
+   "views": 682,
+   "avg_view_duration": "1:09",
+   "avg_view_pct": 78.8,
+   "subs": 0,
+   "likes": 11
+  },
+  {
+   "topic": "조디악 킬러",
+   "views": 628,
+   "avg_view_duration": "1:30",
+   "avg_view_pct": 98.1,
+   "subs": 1,
+   "likes": 7
+  },
+  {
+   "topic": "데스밸리 움직이는 돌",
+   "views": 613,
+   "avg_view_duration": "1:39",
+   "avg_view_pct": 112.7,
+   "subs": 2,
+   "likes": 19
+  },
+  {
+   "topic": "보이니치 필사본",
+   "views": 530,
+   "avg_view_duration": "1:34",
+   "avg_view_pct": 118.0,
+   "subs": 0,
+   "likes": 6
+  },
+  {
+   "topic": "빅풋",
+   "views": 494,
+   "avg_view_duration": "1:11",
+   "avg_view_pct": 85.0,
+   "subs": 3,
+   "likes": 12
+  },
+  {
+   "topic": "하멜른 피리 부는 사나이",
+   "views": 468,
+   "avg_view_duration": "1:25",
+   "avg_view_pct": 94.1,
+   "subs": 2,
+   "likes": 6
+  },
+  {
+   "topic": "데번의 악마의 발자국",
+   "views": 439,
+   "avg_view_duration": "1:58",
+   "avg_view_pct": 150.2,
+   "subs": 1,
+   "likes": 2
+  },
+  {
+   "topic": "바그다드 배터리",
+   "views": 397,
+   "avg_view_duration": "1:48",
+   "avg_view_pct": 127.8,
+   "subs": 0,
+   "likes": 3
+  },
+  {
+   "topic": "투탕카멘의 저주",
+   "views": 344,
+   "avg_view_duration": "2:35",
+   "avg_view_pct": 169.3,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "사해 문서",
+   "views": 339,
+   "avg_view_duration": "0:56",
+   "avg_view_pct": 65.5,
+   "subs": 0,
+   "likes": 5
+  },
+  {
+   "topic": "70년 넘게 풀리지 않은 암호",
+   "views": 220,
+   "avg_view_duration": "0:24",
+   "avg_view_pct": 23.1,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "카스파 하우저",
+   "views": 183,
+   "avg_view_duration": "1:21",
+   "avg_view_pct": 98.1,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "타이타닉 마지막 밤",
+   "views": 173,
+   "avg_view_duration": "1:21",
+   "avg_view_pct": 91.7,
+   "subs": 0,
+   "likes": 2
+  },
+  {
+   "topic": "진시황릉",
+   "views": 148,
+   "avg_view_duration": "4:31",
+   "avg_view_pct": 323.0,
+   "subs": 0,
+   "likes": 2
+  },
+  {
+   "topic": "스프링힐 잭",
+   "views": 139,
+   "avg_view_duration": "2:25",
+   "avg_view_pct": 175.3,
+   "subs": 0,
+   "likes": 3
+  },
+  {
+   "topic": "20XX 정체불명의 빛 보고 후 실종",
+   "views": 137,
+   "avg_view_duration": "0:43",
+   "avg_view_pct": 53.0,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "요로의 물고기 비",
+   "views": 117,
+   "avg_view_duration": "0:24",
+   "avg_view_pct": 27.7,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "노스트라다무스",
+   "views": 117,
+   "avg_view_duration": "3:00",
+   "avg_view_pct": 207.6,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "코팅리 요정 사진",
+   "views": 113,
+   "avg_view_duration": "0:11",
+   "avg_view_pct": 12.3,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "아나스타샤",
+   "views": 113,
+   "avg_view_duration": "0:59",
+   "avg_view_pct": 58.2,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "MH370",
+   "views": 113,
+   "avg_view_duration": "2:15",
+   "avg_view_pct": 168.8,
+   "subs": 2,
+   "likes": 3
+  },
+  {
+   "topic": "잭 더 리퍼",
+   "views": 100,
+   "avg_view_duration": "0:48",
+   "avg_view_pct": 60.8,
+   "subs": 1,
+   "likes": 4
+  },
+  {
+   "topic": "호프 다이아몬드",
+   "views": 94,
+   "avg_view_duration": "2:25",
+   "avg_view_pct": 101.9,
+   "subs": 0,
+   "likes": 2
+  },
+  {
+   "topic": "대피라미드",
+   "views": 82,
+   "avg_view_duration": "3:08",
+   "avg_view_pct": 238.7,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "고대 문명 4가지 몰아보기(롱폼)",
+   "views": 82,
+   "avg_view_duration": "2:30",
+   "avg_view_pct": 40.1,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "1997년 피닉스 라이트",
+   "views": 79,
+   "avg_view_duration": "0:24",
+   "avg_view_pct": 32.8,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "템플기사단의 보물",
+   "views": 78,
+   "avg_view_duration": "4:22",
+   "avg_view_pct": 301.2,
+   "subs": 0,
+   "likes": 2
+  },
+  {
+   "topic": "노아의 방주",
+   "views": 75,
+   "avg_view_duration": "1:12",
+   "avg_view_pct": 89.2,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "로스웰 UFO",
+   "views": 73,
+   "avg_view_duration": "0:54",
+   "avg_view_pct": 57.0,
+   "subs": 0,
+   "likes": 1
+  },
+  {
+   "topic": "데린쿠유",
+   "views": 70,
+   "avg_view_duration": "1:01",
+   "avg_view_pct": 86.2,
+   "subs": 1,
+   "likes": 1
+  },
+  {
+   "topic": "루프쿤드 해골 호수",
+   "views": 67,
+   "avg_view_duration": "0:43",
+   "avg_view_pct": 49.8,
+   "subs": 0,
+   "likes": 0
+  },
+  {
+   "topic": "괴베클리 테페",
+   "views": 54,
+   "avg_view_duration": "2:37",
+   "avg_view_pct": 194.1,
+   "subs": 0,
+   "likes": 1
+  }
+ ]
+}
