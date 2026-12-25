@@ -410,8 +410,8 @@
    "at": "2026-12-25T20:02:36.529246+09:00",
    "thread_id": "18136242556802201",
    "title": "배당기준일, 12월에 사면 배당 받나",
-   "done": false,
-   "error": "threads POST 29206699282348719/threads -> 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\""
+   "done": true,
+   "card": true
   }
  },
  "pages": [
