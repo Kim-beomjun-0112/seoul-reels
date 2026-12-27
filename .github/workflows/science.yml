@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 대기했다 실행돼도 항상 최신 게시 기록을 읽는다(중복 게시 방지)
       - name: 인스타 릴스 + 스레드 게시
         env:
           SCIENCE_IG_TOKEN: ${{ secrets.SCIENCE_IG_TOKEN }}

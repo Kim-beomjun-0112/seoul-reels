@@ -26,6 +26,8 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 대기했다 실행돼도 항상 최신 게시 기록을 읽는다(중복 게시 방지)
       - name: 중계 페이지 만들기
         id: build
         run: python3 threads_post.py --build

@@ -83,7 +83,19 @@ def wait_ready(base, cid, token, field, ok, bad, limit=600):
 
 
 # ------------------------------------------------------------------ 인스타
+def find_posted(caption):
+    """같은 설명의 릴스가 이미 올라가 있으면 그 ID. 조회에 실패하면 예외 → 이번에는 올리지 않는다."""
+    for m in call(IG_API, "GET", "me/media", IG_TOKEN, fields="id,caption", limit="50").get("data", []):
+        if (m.get("caption") or "").strip() == caption.strip():
+            return m["id"]
+    return None
+
+
 def post_ig(item):
+    done = find_posted(item["ig_caption"])
+    if done:
+        print(f"{item['ep']}: 이미 올라가 있음 → 기록만 저장")
+        return done
     last = None
     for vurl, curl in zip(media_urls(item["video"]), media_urls(item["cover"])):
         try:
@@ -95,6 +107,9 @@ def post_ig(item):
         except Exception as e:
             last = e
             print("인스타 시도 실패:", e)
+            done = find_posted(item["ig_caption"])  # 실패로 보여도 올라갔을 수 있다
+            if done:
+                return done
     raise last
 
 
